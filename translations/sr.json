@@ -1,0 +1,119 @@
+{
+  "common": {
+    "hello": "Zdravo",
+    "aBitAboutMe": "Malo o meni",
+    "resume": "Biografija",
+    "projects": "Projekti",
+    "contact": "Kontakt",
+    "phone": "Telefon",
+    "email": "Email",
+    "followMe": "Pratite me",
+    "visitWebsite": "Posetite sajt"
+  },
+  "hero": {
+    "introduction": "Zdravo, ja sam Đorđe Stanković, <strong>full-stack programer</strong> sa jakim fokusom na napredni front-end i solidnim znanjem back-end razvoja.",
+    "websiteInfo": "Na ovom sajtu možete pronaći moju biografiju, projekte i kontakt informacije.",
+    "projectsInvitation": "Posebno vas pozivam da istražite <strong>sekciju Projekti</strong>, gde predstavljam aplikacije kao što je <strong>photo editor</strong> – jedinstveno front-end rešenje koje sam napravio od nule i koje najbolje pokazuje moju sposobnost da pretvorim ideje u inovativne i funkcionalne proizvode."
+  },
+  "header": {
+    "fullstackDeveloper": "Fullstack programer"
+  },
+  "projects": {
+    "title": "Projekti",
+    "digitalSignage": {
+      "title": "Digital Signage Software - Real Pixel",
+      "description": "<strong>Kompletan enterprise-level</strong> digital signage softver <strong>razvijen</strong> za kreiranje i upravljanje sadržajem za digitalne displeje. Softver se sastoji od dve glavne aplikacije: <strong>Trackeditor</strong>, koja omogućava kreiranje, editovanje i upravljanje <strong>video sadržajem</strong> za digitalne displeje, i <strong>Mediamaker</strong>, <strong>photo editor</strong> aplikacija za kreiranje i editovanje slika sa <strong>kompletnim setom alata</strong> za <strong>obradu fotografija</strong>, <strong>grafičke elemente</strong> i dizajn. Ovo <strong>kompletno rešenje</strong> omogućava korisnicima da kreiraju <strong>profesionalne prezentacije</strong>, <strong>reklame</strong> i informativni sadržaj prikazan u javnim prostorima, što ga čini idealnim za biznise, kreativce, dizajnere i sve one koji rade sa <strong>vizuelnim sadržajem</strong>."
+    },
+    "bookingSystem": {
+      "title": "Sistem za upravljanje rezervacijama - Backstage Friseur",
+      "description": "<strong>Enterprise-level kompletan sistem za upravljanje</strong> razvijen za salone lepote i frizerske salone, pokrivajući sve aspekte rada salona. Sistem uključuje <strong>online rezervacije</strong> i <strong>zakazivanje termina</strong>, omogućavajući klijentima da rezervišu usluge kroz jednostavan interfejs. Sadrži sveobuhvatan <strong>sistem za upravljanje klijentima (CRM)</strong> sa detaljnim profilima, istorijom termina i preferencama. Sistem omogućava <strong>raspored zaposlenih</strong> i <strong>upravljanje radnim opterećenjem</strong>, sa podrškom za više frizera i pružaoce usluga. <strong>Upravljanje katalogom usluga</strong> omogućava salonima da organizuju usluge, cene i trajanje, dok <strong>praćenje zaliha</strong> upravlja proizvodima, materijalima i nivoima zaliha."
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 By Đorđe Stanković."
+  },
+  "contact": {
+    "title": "Kontaktirajte Me",
+    "subtitle": "Imate projekat na umu ili želite da saradjujemo? Slobodno mi pišite!",
+    "name": "Ime",
+    "namePlaceholder": "Vaše ime",
+    "email": "Email",
+    "emailPlaceholder": "vas.email@example.com",
+    "message": "Poruka",
+    "messagePlaceholder": "Recite mi o vašem projektu ili upitu...",
+    "sendButton": "Pošalji Poruku",
+    "sending": "Šalje se...",
+    "success": "Hvala! Vaša poruka je uspešno poslata.",
+    "error": "Ups! Nešto je pošlo po zlu. Molimo pokušajte ponovo."
+  },
+  "resume": {
+    "title": "Biografija",
+    "workExperience": {
+      "title": "Radno Iskustvo",
+      "lumenSpei": {
+        "period": "2024 - Sadašnjost",
+        "position": "Lumen Spei Digital - Frontend programer",
+        "desc1": "Preuzimanje i potpuna rekonstrukcija postojećeg <b>kod bazisa</b> primenom najviših inženjerskih standarda i najboljih praksi za <b>enterprise-level klijenta (Real-Pixel)</b>, uključujući glavne funkcionalnosti kao što su <b>Track Editor</b> i <b>Photo Editor</b> razvijeni u <b>React</b>-u koristeći Canvas API.",
+        "desc2": "Saradnja sa frontend (web i mobilni) i backend timovima na prenosu ključnih funkcionalnosti sa web platforme na <b>mobilne uređaje</b> koristeći <b>React Native</b>, za <b>vladinog klijenta</b>.",
+        "desc3": "Razvoj specifičnih funkcionalnosti kao što su <b>galerija</b> i <b>sistem za obaveštenja</b> u React Native okruženju za klijenta <b>SOS Dečja Sela</b>."
+      },
+      "etherealSoft": {
+        "period": "2023 - 2024",
+        "position": "Ethereal Soft - Fullstack programer (Nezavisno)",
+        "desc1": "<b>Radio</b> na <b>Gantt Chart aplikaciji</b> – <b>frontend</b> u <b>Next.js (Next14)</b> i <b>backend</b> u <b>Express</b>-u sa <b>PostgreSQL bazom podataka</b>. Doprineo <b>razvoju vizualizacije zadataka</b> i <b>autentifikacionog sistema</b>."
+      },
+      "zerox": {
+        "period": "2022 - 2024",
+        "position": "Zerox - Frontend programer",
+        "desc1": "<b>Razvio</b> kompletnu <b>CMS aplikaciju</b> za <b>Premier Pursuits</b>, uključujući <b>slideshow komponentu</b> i <b>napredne tabele</b>.",
+        "desc2": "<b>Implementirao</b> <b>Web3 funkcionalnosti</b> i <b>UI</b> za <b>Africarare</b> koristeći <b>Next.js</b> i integraciju sa <b>blockchain servisima</b>."
+      },
+      "freelance": {
+        "period": "2021 - sadašnjost",
+        "position": "Freelance - Fullstack programer",
+        "desc1": "<b>Razvoj</b> različitih <b>full-stack</b> i <b>frontend projekata</b> koristeći <b>React/NextJS i Express</b>, kao što su <b>veb prodavnica</b> za prodaju jedinstvene obuće i odeće, <b>aplikacija za zakazivanje termina</b> za frizerski salon sa <b>upravljanjem korisnicima</b>, i <b>refaktorisanje veb prodavnice</b> koristeći <b>Yii framework</b>."
+      }
+    },
+    "education": {
+      "title": "Obrazovanje",
+      "masters": {
+        "period": "2024 - Sadašnjost",
+        "degree": "Univerzitet u Nišu | Master akademske studije – Inženjerski menadžment, Smer: Poslovni informacioni sistemi u inženjerskom menadžmentu (U toku)",
+        "desc1": "Mašinski fakultet – fokus na <b>poslovne informacione sisteme</b>, <b>upravljanje projektima</b>, i <b>integraciju IT rešenja</b> u inženjerske procese."
+      },
+      "bachelors": {
+        "period": "2019 - 2024",
+        "degree": "Univerzitet u Nišu | Osnovne akademske studije – Inženjerski menadžment",
+        "desc1": "Mašinski fakultet – četvorogodišnji osnovni program (240 ESPB) iz Inženjerskog menadžmenta, deo oblasti industrijskog inženjerstva i industrijskog menadžmenta."
+      }
+    },
+    "skills": {
+      "title": "Veštine i Ekspertiza",
+      "frontend": {
+        "title": "Frontend — Napredno",
+        "item1": "<b>HTML, CSS</b> – semantičko označavanje, responsive layouti, pristupačnost, moderne CSS prakse.",
+        "item2": "<b>JavaScript / TypeScript</b> – napredno tipiziranje, modularna arhitektura, optimizacija performansi.",
+        "item3": "<b>React</b> & <b>Next.js</b> – SPA/SSR/SSG, podešavanje performansi, rutiranje, preuzimanje podataka, biblioteke za ponovnu upotrebu UI komponenti.",
+        "item4": "<b>Vue</b> – izgradnja malih do srednje velikih SPA aplikacija, komponentno baziran dizajn, upravljanje stanjem.",
+        "deliverable": "<b>Šta mogu da pružim:</b> kompleksne produkcije spremne veb aplikacije, UI biblioteke, dizajn sisteme, i SEO optimizovane visoko performantne Next.js sajtove."
+      },
+      "backend": {
+        "title": "Backend — Srednje napredno",
+        "item1": "<b>Node.js</b> & <b>Express</b> – REST API dizajn, autentifikacija/autorizacija (JWT/cookies), CRUD operacije, validacija.",
+        "item2": "Integracije sa trećim stranama (plaćanja, email, skladištenje), podešavanje middleware-a i logovanje.",
+        "deliverable": "<b>Šta mogu da pružim:</b> pouzdane backend servise za podršku poslovnim procesima, razvoj API-ja za frontend aplikacije, i integracije servisa."
+      },
+      "mobile": {
+        "title": "Mobilno — Srednje napredno",
+        "item1": "<b>React Native</b> – cross-platform aplikacije, navigacija, forme, obaveštenja, i backend integracije.",
+        "deliverable": "<b>Šta mogu da pružim:</b> funkcionalne mobilne aplikacije sa konzistentnim UI-jem i backend konektivnošću."
+      },
+      "python": {
+        "title": "Python — Početnik",
+        "item1": "Osnovno skriptovanje, automatizacija, i razumevanje struktura podataka.",
+        "deliverable": "<b>Šta mogu da pružim:</b> male skripte, automatizacija procesa, i kontinuirano učenje u backend/podaci kontekstima."
+      }
+    }
+  }
+}
+

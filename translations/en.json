@@ -1,0 +1,119 @@
+{
+  "common": {
+    "hello": "Hello",
+    "aBitAboutMe": "A bit about me",
+    "resume": "Resume",
+    "projects": "Projects",
+    "contact": "Contact",
+    "phone": "Phone",
+    "email": "Email",
+    "followMe": "Follow me",
+    "visitWebsite": "Visit Website"
+  },
+  "hero": {
+    "introduction": "Hi, I'm Djordje Stanković, a <strong>full-stack developer</strong> with a strong focus on advanced front-end and solid knowledge of back-end development.",
+    "websiteInfo": "On this website, you'll find my resume, projects, and contact information.",
+    "projectsInvitation": "I especially invite you to explore the <strong>Projects section</strong>, where I showcase applications such as a <strong>photo editor</strong> – a unique front-end solution I built from scratch that best demonstrates my ability to turn ideas into innovative and functional products."
+  },
+  "header": {
+    "fullstackDeveloper": "Fullstack developer"
+  },
+  "projects": {
+    "title": "Projects",
+    "digitalSignage": {
+      "title": "Digital Signage Software - Real Pixel",
+      "description": "<strong>Comprehensive enterprise-level</strong> digital signage solution <strong>developed</strong> for creating and managing content for digital displays. The software consists of two main applications: <strong>Trackeditor</strong>, which enables creation, editing and management of <strong>video content</strong> for digital displays, and <strong>Mediamaker</strong>, a <strong>photo editor</strong> application for creating and editing images with a <strong>complete set of tools</strong> for <strong>photo processing</strong>, <strong>graphic elements</strong> and design. This <strong>complete solution</strong> allows users to create <strong>professional presentations</strong>, <strong>advertisements</strong> and informational content displayed in public spaces, making it ideal for businesses, creatives, designers and anyone who works with <strong>visual content</strong>."
+    },
+    "bookingSystem": {
+      "title": "Booking Management System - Backstage Friseur",
+      "description": "<strong>Enterprise-level complete management system</strong> developed for beauty salons and hair salons, covering all aspects of salon operations. The system includes <strong>online booking</strong> and <strong>appointment scheduling</strong>, allowing clients to reserve services through a user-friendly interface. It features comprehensive <strong>client management (CRM)</strong> with detailed profiles, appointment history, and preferences. The system enables <strong>employee scheduling</strong> and <strong>workload management</strong>, with support for multiple stylists and service providers. <strong>Service catalog management</strong> allows salons to organize services, pricing, and duration, while <strong>inventory tracking</strong> manages products, supplies, and stock levels."
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 By Djordje Stankovic."
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project in mind or want to collaborate? Feel free to reach out!",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "your.email@example.com",
+    "message": "Message",
+    "messagePlaceholder": "Tell me about your project or inquiry...",
+    "sendButton": "Send Message",
+    "sending": "Sending...",
+    "success": "Thank you! Your message has been sent successfully.",
+    "error": "Oops! Something went wrong. Please try again."
+  },
+  "resume": {
+    "title": "Resume",
+    "workExperience": {
+      "title": "Work Experience",
+      "lumenSpei": {
+        "period": "2024 - Present",
+        "position": "Lumen Spei Digital - Frontend developer",
+        "desc1": "Taking over and fully reconstructing the existing <b>codebase</b> by applying the highest engineering standards and best practices for an <b>enterprise-level client (Real-Pixel)</b>, including flagship features such as the <b>Track Editor</b> and <b>Photo Editor</b> developed in <b>React</b> using the Canvas API.",
+        "desc2": "Collaborating with frontend (web and mobile) and backend teams on transferring key functionalities from the web platform to <b>mobile devices</b> using <b>React Native</b>, for a <b>government-level client</b>.",
+        "desc3": "Developing specific functionalities such as a <b>gallery</b> and <b>notification system</b> in a React Native environment for the client <b>SOS Children's Village</b>."
+      },
+      "etherealSoft": {
+        "period": "2023 - 2024",
+        "position": "Ethereal Soft - Fullstack developer (Part Time)",
+        "desc1": "<b>Worked</b> on a <b>Gantt Chart application</b> – <b>frontend</b> in <b>Next.js (Next14)</b> and <b>backend</b> in <b>Express</b> with a <b>PostgreSQL database</b>. Contributed to the <b>development of task visualization</b> and the <b>authentication system</b>."
+      },
+      "zerox": {
+        "period": "2022 - 2024",
+        "position": "Zerox - Frontend developer",
+        "desc1": "<b>Developed</b> a complete <b>CMS application</b> for <b>Premier Pursuits</b>, including a <b>slideshow component</b> and <b>advanced tables</b>.",
+        "desc2": "<b>Implemented</b> <b>Web3 functionalities</b> and <b>UI</b> for <b>Africarare</b> using <b>Next.js</b> and integration with <b>blockchain services</b>."
+      },
+      "freelance": {
+        "period": "2021 - present",
+        "position": "Freelance - Fullstack developer",
+        "desc1": "<b>Development</b> of various <b>full-stack</b> and <b>frontend projects</b> using <b>React/NextJS and Express</b>, such as a <b>webshop</b> for selling unique shoes and clothing, an <b>appointment scheduling application</b> for a hair salon with <b>user management</b>, and the <b>refactoring of a webshop</b> using the <b>Yii framework</b>."
+      }
+    },
+    "education": {
+      "title": "Education",
+      "masters": {
+        "period": "2024 - Present",
+        "degree": "University of Niš | Master Academic Studies – Engineering Management, Major: Business Information Systems in Engineering Management (Ongoing)",
+        "desc1": "Faculty of Mechanical Engineering – focused on <b>business information systems</b>, <b>project management</b>, and <b>integration of IT solutions</b> into engineering processes."
+      },
+      "bachelors": {
+        "period": "2019 - 2024",
+        "degree": "University of Niš | Bachelor's Degree – Engineering Management",
+        "desc1": "Faculty of Mechanical Engineering – a four-year undergraduate program (240 ECTS) in Engineering Management, part of the field of industrial engineering and industrial management."
+      }
+    },
+    "skills": {
+      "title": "Skills & Expertise",
+      "frontend": {
+        "title": "Frontend — Advanced",
+        "item1": "<b>HTML, CSS</b> – semantic markup, responsive layouts, accessibility, modern CSS practices.",
+        "item2": "<b>JavaScript / TypeScript</b> – advanced typing, modular architecture, performance optimization.",
+        "item3": "<b>React</b> & <b>Next.js</b> – SPA/SSR/SSG, performance tuning, routing, data-fetching, reusable UI libraries.",
+        "item4": "<b>Vue</b> – building small to medium-scale SPAs, component-based design, state management.",
+        "deliverable": "<b>What I can deliver:</b> complex production-ready web applications, UI libraries, design systems, and SEO-friendly high-performance Next.js sites."
+      },
+      "backend": {
+        "title": "Backend — Intermediate",
+        "item1": "<b>Node.js</b> & <b>Express</b> – REST API design, authentication/authorization (JWT/cookies), CRUD operations, validation.",
+        "item2": "Third-party integrations (payments, email, storage), middleware setup, and logging.",
+        "deliverable": "<b>What I can deliver:</b> reliable backend services to support business processes, API development for frontend applications, and service integrations."
+      },
+      "mobile": {
+        "title": "Mobile — Intermediate",
+        "item1": "<b>React Native</b> – cross-platform apps, navigation, forms, notifications, and backend integrations.",
+        "deliverable": "<b>What I can deliver:</b> functional mobile applications with consistent UI and backend connectivity."
+      },
+      "python": {
+        "title": "Python — Beginner",
+        "item1": "Basic scripting, automation, and understanding of data structures.",
+        "deliverable": "<b>What I can deliver:</b> small-scale scripts, process automation, and continuous learning in backend/data contexts."
+      }
+    }
+  }
+}
+
